@@ -15,7 +15,7 @@ source:
     sha256: 2b69c8032eb3d756944bfb11421687d8cec80ac2308be8574ea6efc9ed7a19d3
 
 build:
-  number: 0
+  number: 1
   skip: match(python, "<3.12")
   script:
     - mkdir builddir
